@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Services | Shreya Agro Agencies</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#07110b;
+    color:white;
+}
+
+/* Navbar */
+
+nav{
+    width:100%;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(0,0,0,0.35);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(255,255,255,0.08);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:800;
+    color:#4ade80;
+}
+
+.logo span{
+    color:white;
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+    align-items:center;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#4ade80;
+}
+
+/* Translate Button */
+
+.translate-btn{
+    background:linear-gradient(135deg,#22c55e,#15803d);
+    border:none;
+    color:white;
+    padding:10px 18px;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.translate-btn:hover{
+    transform:scale(1.05);
+}
+
+/* Hero */
+
+.hero{
+    padding:100px 8% 60px;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:65px;
+    margin-bottom:20px;
+}
+
+.hero h1 span{
+    color:#4ade80;
+}
+
+.hero p{
+    max-width:850px;
+    margin:auto;
+    color:#d1d5db;
+    line-height:1.9;
+    font-size:18px;
+}
+
+/* Services */
+
+.services{
+    padding:40px 8% 100px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:35px;
+}
+
+.service-card{
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.08);
+    border-radius:28px;
+    padding:35px;
+    transition:0.4s;
+    backdrop-filter:blur(10px);
+    text-align:center;
+}
+
+.service-card:hover{
+    transform:translateY(-10px);
+    border-color:#22c55e;
+}
+
+.service-icon{
+    font-size:65px;
+    margin-bottom:20px;
+}
+
+.service-card h2{
+    font-size:28px;
+    margin-bottom:15px;
+}
+
+.service-card p{
+    color:#cbd5e1;
+    line-height:1.9;
+    margin-bottom:25px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 28px;
+    border-radius:12px;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn-primary{
+    background:linear-gradient(135deg,#22c55e,#15803d);
+    color:white;
+}
+
+.btn-primary:hover{
+    transform:scale(1.05);
+}
+
+/* Footer */
+
+footer{
+    text-align:center;
+    padding:30px;
+    border-top:1px solid rgba(255,255,255,0.08);
+    color:#94a3b8;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:42px;
+}
+
+nav{
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav>
+
+<div class="logo">
+SHREYA <span>AGRO</span>
+</div>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="service.html">Services</a></li>
+<li><a href="product.html">Products</a></li>
+<li><a href="contect,html">Contact</a></li>
+
+<li>
+<button class="translate-btn" id="lang-btn" onclick="translateHindi()">
+🌐 हिंदी
+</button>
+</li>
+
+</ul>
+
+</nav>
+
+<!-- Hero -->
+
+<section class="hero">
+
+<h1 id="hero-title">
+Our <span>Premium Services</span>
+</h1>
+
+<p id="hero-text">
+Professional agriculture support and farming solutions for modern farmers.
+</p>
+
+</section>
+
+<!-- Services -->
+
+<section class="services">
+
+<!-- Service 1 -->
+
+<div class="service-card">
+
+<div class="service-icon">🚜</div>
+
+<h2 id="s1-title">Custom Hiring Service</h2>
+
+<p id="s1-text">
+Modern agriculture machines available for farming and field work.
+</p>
+
+<a href="#" class="btn btn-primary">
+Learn More
+</a>
+
+</div>
+
+<!-- Service 2 -->
+
+<div class="service-card">
+
+<div class="service-icon">🌾</div>
+
+<h2 id="s2-title">Harvesting Support</h2>
+
+<p id="s2-text">
+Advanced harvesting support with modern agriculture machinery.
+</p>
+
+<a href="#" class="btn btn-primary">
+Learn More
+</a>
+
+</div>
+
+<!-- Service 3 -->
+
+<div class="service-card">
+
+<div class="service-icon">📋</div>
+
+<h2 id="s3-title">Subsidy Guidance</h2>
+
+<p id="s3-text">
+Help regarding government subsidy schemes and applications.
+</p>
+
+<a href="#" class="btn btn-primary">
+Learn More
+</a>
+
+</div>
+
+<!-- Service 4 -->
+
+<div class="service-card">
+
+<div class="service-icon">🛠️</div>
+
+<h2 id="s4-title">Machine Maintenance</h2>
+
+<p id="s4-text">
+Professional repairing and servicing support for machines.
+</p>
+
+<a href="#" class="btn btn-primary">
+Learn More
+</a>
+
+</div>
+
+<!-- Service 5 -->
+
+<div class="service-card">
+
+<div class="service-icon">🚚</div>
+
+<h2 id="s5-title"> Applications in Agricultural  and Horticulture </h2>
+
+<p id="s5-text">
+Fast and secure delivery service for agriculture equipment.
+</p>
+
+<a href="#" class="btn btn-primary">
+Learn More
+</a>
+
+</div>
+
+<!-- Service 6 -->
+
+<div class="service-card">
+
+<div class="service-icon">🌱</div>
+
+<h2 id="s6-title">Farmer Consultation</h2>
+
+<p id="s6-text">
+Expert farming advice and agriculture equipment consultation.
+</p>
+
+<a href="#" class="btn btn-primary">
+Learn More
+</a>
+
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<footer id="footer-text">
+© 2026 SHREYA AGRO AGENCIES • PANNA • ALL RIGHTS RESERVED
+</footer>
+
+<!-- Translate Script -->
+
+<script>
+
+let hindi = false;
+
+function translateHindi(){
+
+hindi = !hindi;
+
+if(hindi){
+
+document.getElementById("lang-btn").innerHTML = "🌐 English";
+
+document.getElementById("hero-title").innerHTML =
+'हमारी <span>प्रीमियम सेवाएं</span>';
+
+document.getElementById("hero-text").innerHTML =
+"आधुनिक किसानों के लिए प्रोफेशनल कृषि सहायता और खेती समाधान।";
+
+document.getElementById("s1-title").innerHTML =
+"कस्टम हायरिंग सेवा";
+
+document.getElementById("s1-text").innerHTML =
+"खेती और खेत कार्य के लिए आधुनिक कृषि मशीनें उपलब्ध हैं।";
+
+document.getElementById("s2-title").innerHTML =
+"कटाई सहायता";
+
+document.getElementById("s2-text").innerHTML =
+"आधुनिक मशीनों के साथ उन्नत कटाई सहायता।";
+
+document.getElementById("s3-title").innerHTML =
+"सब्सिडी मार्गदर्शन";
+
+document.getElementById("s3-text").innerHTML =
+"सरकारी योजनाओं और सब्सिडी आवेदन में सहायता।";
+
+document.getElementById("s4-title").innerHTML =
+"मशीन मेंटेनेंस";
+
+document.getElementById("s4-text").innerHTML =
+"मशीनों की प्रोफेशनल सर्विस और मरम्मत सुविधा।";
+
+document.getElementById("s5-title").innerHTML =
+"कृषि अभियांत्रिकी और उद्यानिकी में आवेदन";
+
+document.getElementById("s5-text").innerHTML =
+"कृषि अभियांत्रिकी और उद्यानिकी योजनाओं के लिए आवेदन सहायता सेवा।";
+
+document.getElementById("s6-title").innerHTML =
+"किसान सलाह";
+
+document.getElementById("s6-text").innerHTML =
+"खेती और कृषि मशीनरी संबंधी विशेषज्ञ सलाह।";
+
+document.getElementById("footer-text").innerHTML =
+"© 2026 श्रेया एग्रो एजेंसिज • पन्ना • सर्वाधिकार सुरक्षित";
+
+}else{
+
+location.reload();
+
+}
+
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Shreya Agro Agencies</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#07110b;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* Background */
+
+body::before{
+    content:'';
+    position:fixed;
+    width:650px;
+    height:650px;
+    background:#22c55e;
+    filter:blur(180px);
+    opacity:0.15;
+    top:-250px;
+    left:-150px;
+    z-index:-1;
+}
+
+body::after{
+    content:'';
+    position:fixed;
+    width:500px;
+    height:500px;
+    background:#15803d;
+    filter:blur(170px);
+    opacity:0.12;
+    bottom:-200px;
+    right:-120px;
+    z-index:-1;
+}
+
+/* Navbar */
+
+nav{
+    width:100%;
+    padding:18px 8%;
+    position:fixed;
+    top:0;
+    z-index:1000;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    backdrop-filter:blur(15px);
+    background:rgba(0,0,0,0.25);
+    border-bottom:1px solid rgba(255,255,255,0.08);
+}
+
+.logo{
+    font-size:30px;
+    font-weight:800;
+    color:#4ade80;
+}
+
+.logo span{
+    color:white;
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+    align-items:center;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#4ade80;
+}
+
+/* Translate Button */
+
+.translate-btn{
+    background:linear-gradient(135deg,#22c55e,#15803d);
+    border:none;
+    color:white;
+    padding:10px 18px;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.translate-btn:hover{
+    transform:scale(1.05);
+}
+
+/* Hero */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:140px 8% 80px;
+}
+
+.hero-content{
+    max-width:1000px;
+}
+
+.badge{
+    display:inline-block;
+    padding:10px 24px;
+    border-radius:50px;
+    background:rgba(34,197,94,0.12);
+    border:1px solid rgba(74,222,128,0.3);
+    color:#86efac;
+    margin-bottom:30px;
+    font-size:14px;
+}
+
+.hero h1{
+    font-size:72px;
+    line-height:1.1;
+    margin-bottom:25px;
+    font-weight:800;
+}
+
+.hero h1 span{
+    color:#4ade80;
+}
+
+.hero p{
+    font-size:19px;
+    color:#d1d5db;
+    line-height:1.9;
+    margin-bottom:45px;
+}
+
+.hero-buttons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    padding:16px 34px;
+    border-radius:14px;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.4s;
+}
+
+.btn-primary{
+    background:linear-gradient(135deg,#22c55e,#15803d);
+    color:white;
+    box-shadow:0 15px 40px rgba(34,197,94,0.35);
+}
+
+.btn-primary:hover{
+    transform:translateY(-5px);
+}
+
+.btn-outline{
+    border:1px solid rgba(255,255,255,0.15);
+    background:rgba(255,255,255,0.05);
+    color:white;
+}
+
+.btn-outline:hover{
+    background:rgba(255,255,255,0.12);
+}
+
+/* Sections */
+
+.section{
+    padding:90px 8%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.section-title h2{
+    font-size:46px;
+    margin-bottom:15px;
+}
+
+.section-title p{
+    color:#94a3b8;
+}
+
+/* Subsidy */
+
+.subsidy{
+    background:linear-gradient(135deg,#15803d,#166534);
+    border-radius:35px;
+    padding:60px 40px;
+    text-align:center;
+}
+
+.subsidy h2{
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.subsidy p{
+    max-width:850px;
+    margin:auto;
+    line-height:2;
+    font-size:18px;
+}
+
+/* Contact */
+
+.contact-box{
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.08);
+    border-radius:30px;
+    padding:60px 30px;
+    text-align:center;
+}
+
+.contact-box h2{
+    font-size:44px;
+    margin-bottom:20px;
+}
+
+.contact-box p{
+    color:#d1d5db;
+    line-height:2;
+    font-size:18px;
+}
+
+/* Footer */
+
+footer{
+    margin-top:80px;
+    padding:30px;
+    text-align:center;
+    border-top:1px solid rgba(255,255,255,0.08);
+    color:#94a3b8;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:45px;
+}
+
+nav{
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:18px;
+}
+
+.section-title h2{
+    font-size:34px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav>
+
+<div class="logo">
+SHREYA <span>AGRO</span>
+</div>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="service.html">Services</a></li>
+<li><a href="product.html">Products</a></li>
+<li><a href="contect.html">Contact</a></li>
+
+<li>
+<button class="translate-btn" id="lang-btn" onclick="translateHindi()">
+🌐 हिंदी
+</button>
+</li>
+
+</ul>
+
+</nav>
+
+<!-- Hero -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<div class="badge" id="badge-text">
+🌾 CUSTOM HIRING YOJNA • FARM MACHINERY • SUBSIDY SUPPORT
+</div>
+
+<h1 id="hero-title">
+Modern Agriculture With
+<span>Shreya Agro Agencies</span>
+</h1>
+
+<p id="hero-text">
+Shreya Agro Agencies provides premium agriculture machinery,
+farm equipment, subsidy assistance and modern farming solutions
+for farmers across the region.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#" class="btn btn-primary" id="explore-btn">
+Explore Products
+</a>
+
+<a href="#" class="btn btn-outline" id="contact-btn">
+📞 Contact Agency
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Products Heading Only -->
+
+<section class="section">
+
+<div class="section-title">
+
+<h2 id="product-title"></h2>
+
+<p id="product-sub"></p>
+
+</div>
+
+</section>
+
+<!-- Subsidy -->
+
+<section class="section">
+
+<div class="subsidy">
+
+<h2 id="subsidy-title">
+Government Subsidy Support
+</h2>
+
+<p id="subsidy-text">
+Farmers can get subsidy benefits on selected agriculture machinery
+if their name is approved under government subsidy schemes.
+Our agency also helps farmers with information and guidance
+related to subsidy processes.
+</p>
+
+</div>
+
+</section>
+
+<!-- Contact -->
+
+<section class="section">
+
+<div class="contact-box">
+
+<h2 id="contact-title">
+Visit Our Agency
+</h2>
+
+<p id="contact-text">
+📍 Shreya Agro Agencies <br>
+BTI Chouraha, Panna <br><br>
+
+🌾 Trusted Agriculture Partner For Farmers
+</p>
+
+<a href="#" class="btn btn-primary" id="contact-button">
+📞 Contact Now
+</a>
+
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<footer id="footer-text">
+© 2026 SHREYA AGRO AGENCIES • PANNA • ALL RIGHTS RESERVED
+</footer>
+
+<!-- Translate Script -->
+
+<script>
+
+let hindi = false;
+
+function translateHindi(){
+
+hindi = !hindi;
+
+if(hindi){
+
+document.getElementById("lang-btn").innerHTML =
+"🌐 English";
+
+document.getElementById("badge-text").innerHTML =
+"🌾 कस्टम हायरिंग योजना • कृषि मशीनरी • सब्सिडी सहायता";
+
+document.getElementById("hero-title").innerHTML =
+'आधुनिक खेती के लिए <span>श्रेया एग्रो एजेंसिज</span>';
+
+document.getElementById("hero-text").innerHTML =
+"श्रेया एग्रो एजेंसिज किसानों के लिए कृषि मशीनरी, कृषि उपकरण, सब्सिडी सहायता और आधुनिक खेती समाधान प्रदान करती है।";
+
+document.getElementById("explore-btn").innerHTML =
+"उत्पाद देखें";
+
+document.getElementById("contact-btn").innerHTML =
+"📞 संपर्क करें";
+
+document.getElementById("subsidy-title").innerHTML =
+"सरकारी सब्सिडी सहायता";
+
+document.getElementById("subsidy-text").innerHTML =
+"यदि किसानों का नाम सरकारी योजना में चयनित होता है तो कृषि मशीनरी पर सब्सिडी प्राप्त हो सकती है। हमारी एजेंसी सब्सिडी प्रक्रिया में मार्गदर्शन भी प्रदान करती है।";
+
+document.getElementById("contact-title").innerHTML =
+"हमारी एजेंसी पर आएं";
+
+document.getElementById("contact-text").innerHTML =
+"📍 श्रेया एग्रो एजेंसिज <br> बीटीआई चौराहा, पन्ना <br><br> 🌾 किसानों का विश्वसनीय कृषि साथी";
+
+document.getElementById("contact-button").innerHTML =
+"📞 अभी संपर्क करें";
+
+document.getElementById("footer-text").innerHTML =
+"© 2026 श्रेया एग्रो एजेंसिज • पन्ना • सर्वाधिकार सुरक्षित";
+
+}else{
+
+location.reload();
+
+}
+
+}
+
+</script>
+
+</body>
+</html>

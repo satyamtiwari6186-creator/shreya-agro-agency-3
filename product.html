@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Products | Shreya Agro Agencies</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#07110b;
+    color:white;
+}
+
+/* Navbar */
+
+nav{
+    width:100%;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(0,0,0,0.35);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(255,255,255,0.08);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:800;
+    color:#4ade80;
+}
+
+.logo span{
+    color:white;
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+    align-items:center;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#4ade80;
+}
+
+/* Translate Button */
+
+.translate-btn{
+    background:linear-gradient(135deg,#22c55e,#15803d);
+    border:none;
+    color:white;
+    padding:10px 18px;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.translate-btn:hover{
+    transform:scale(1.05);
+}
+
+/* Hero */
+
+.hero{
+    padding:100px 8% 60px;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:65px;
+    margin-bottom:20px;
+}
+
+.hero h1 span{
+    color:#4ade80;
+}
+
+.hero p{
+    max-width:850px;
+    margin:auto;
+    color:#d1d5db;
+    line-height:1.9;
+    font-size:18px;
+}
+
+/* Products */
+
+.products{
+    padding:40px 8% 100px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:35px;
+}
+
+.product-card{
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.08);
+    border-radius:28px;
+    overflow:hidden;
+    transition:0.4s;
+    backdrop-filter:blur(10px);
+}
+
+.product-card:hover{
+    transform:translateY(-10px);
+    border-color:#22c55e;
+}
+
+.product-image{
+    background:#0f172a;
+    padding:35px;
+    text-align:center;
+}
+
+.product-image img{
+    width:140px;
+    height:140px;
+    object-fit:contain;
+}
+
+.product-content{
+    padding:30px;
+}
+
+.product-content h2{
+    font-size:28px;
+    margin-bottom:15px;
+}
+
+.product-content p{
+    color:#cbd5e1;
+    line-height:1.9;
+    margin-bottom:25px;
+}
+
+.features{
+    margin-bottom:25px;
+}
+
+.features li{
+    list-style:none;
+    margin-bottom:12px;
+    color:#d1d5db;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 28px;
+    border-radius:12px;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn-primary{
+    background:linear-gradient(135deg,#22c55e,#15803d);
+    color:white;
+}
+
+.btn-primary:hover{
+    transform:scale(1.05);
+}
+
+/* Footer */
+
+footer{
+    text-align:center;
+    padding:30px;
+    border-top:1px solid rgba(255,255,255,0.08);
+    color:#94a3b8;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:42px;
+}
+
+nav{
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav>
+
+<div class="logo">
+SHREYA <span>AGRO</span>
+</div>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="product.html">Products</a></li>
+<li><a href="service.html">Services</a></li>
+<li><a href="contect.html">Contact</a></li>
+
+<li>
+<button class="translate-btn" id="lang-btn" onclick="translateHindi()">
+🌐 हिंदी
+</button>
+</li>
+
+</ul>
+
+</nav>
+
+<!-- Hero -->
+
+<section class="hero">
+
+<h1 id="hero-title">
+Our <span>Premium Products</span>
+</h1>
+
+<p id="hero-text">
+Shreya Agro Agencies provides high quality agriculture machinery,
+farm equipment and farming solutions for modern agriculture.
+</p>
+
+</section>
+
+<!-- Products -->
+
+<section class="products">
+
+<!-- Product 1 -->
+
+<div class="product-card">
+
+<div class="product-image">
+<img src="https://cdn-icons-png.flaticon.com/512/1995/1995470.png">
+</div>
+
+<div class="product-content">
+
+<h2 id="p1-title">Bull Backhoe Loader</h2>
+
+<p id="p1-text">
+Powerful loader machine for digging, loading and construction work.
+</p>
+
+<ul class="features">
+<li>✔ Heavy Duty Machine</li>
+<li>✔ High Performance</li>
+<li>✔ Durable Build</li>
+</ul>
+
+<a href="#" class="btn btn-primary">
+View Details
+</a>
+
+</div>
+
+</div>
+
+<!-- Product 2 -->
+
+<div class="product-card">
+
+<div class="product-image">
+<img src="https://cdn-icons-png.flaticon.com/512/3050/3050525.png">
+</div>
+
+<div class="product-content">
+
+<h2 id="p2-title">Malwa Multicrop Thresher</h2>
+
+<p id="p2-text">
+Efficient machine for threshing multiple crops with high productivity.
+</p>
+
+<ul class="features">
+<li>✔ Fast Processing</li>
+<li>✔ Fuel Efficient</li>
+<li>✔ Reliable Quality</li>
+</ul>
+
+<a href="#" class="btn btn-primary">
+View Details
+</a>
+
+</div>
+
+</div>
+
+<!-- Product 3 -->
+
+<div class="product-card">
+
+<div class="product-image">
+<img src="https://cdn-icons-png.flaticon.com/512/628/628324.png">
+</div>
+
+<div class="product-content">
+
+<h2 id="p3-title">Seed Drill</h2>
+
+<p id="p3-text">
+Advanced seed sowing equipment for accurate and efficient farming.
+</p>
+
+<ul class="features">
+<li>✔ Uniform Seeding</li>
+<li>✔ Time Saving</li>
+<li>✔ Easy Operation</li>
+</ul>
+
+<a href="#" class="btn btn-primary">
+View Details
+</a>
+
+</div>
+
+</div>
+
+<!-- Product 4 -->
+
+<div class="product-card">
+
+<div class="product-image">
+<img src="https://cdn-icons-png.flaticon.com/512/2554/2554936.png">
+</div>
+
+<div class="product-content">
+
+<h2 id="p4-title">Rotavator</h2>
+
+<p id="p4-text">
+High quality soil preparation machine for better farming results.
+</p>
+
+<ul class="features">
+<li>✔ Strong Blades</li>
+<li>✔ Smooth Performance</li>
+<li>✔ Long Life</li>
+</ul>
+
+<a href="#" class="btn btn-primary">
+View Details
+</a>
+
+</div>
+
+</div>
+
+<!-- Product 5 -->
+
+<div class="product-card">
+
+<div class="product-image">
+<img src="https://cdn-icons-png.flaticon.com/512/766/766212.png">
+</div>
+
+<div class="product-content">
+
+<h2 id="p5-title">Malwa Straw Reaper</h2>
+
+<p id="p5-text">
+Efficient crop residue management machine for harvesting support.
+</p>
+
+<ul class="features">
+<li>✔ Easy Harvesting</li>
+<li>✔ Strong Engine</li>
+<li>✔ Modern Technology</li>
+</ul>
+
+<a href="#" class="btn btn-primary">
+View Details
+</a>
+
+</div>
+
+</div>
+
+<!-- Product 6 -->
+
+<div class="product-card">
+
+<div class="product-image">
+<img src="https://cdn-icons-png.flaticon.com/512/2933/2933245.png">
+</div>
+
+<div class="product-content">
+
+<h2 id="p6-title">Finolex Pipe</h2>
+
+<p id="p6-text">
+Premium quality pipe solutions for irrigation and water systems.
+</p>
+
+<ul class="features">
+<li>✔ Durable Material</li>
+<li>✔ Water Resistant</li>
+<li>✔ Long Lasting</li>
+</ul>
+
+<a href="#" class="btn btn-primary">
+View Details
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<footer id="footer-text">
+© 2026 SHREYA AGRO AGENCIES • PANNA • ALL RIGHTS RESERVED
+</footer>
+
+<!-- Translate Script -->
+
+<script>
+
+let hindi = false;
+
+function translateHindi(){
+
+hindi = !hindi;
+
+if(hindi){
+
+document.getElementById("lang-btn").innerHTML = "🌐 English";
+
+document.getElementById("hero-title").innerHTML =
+'हमारे <span>प्रीमियम उत्पाद</span>';
+
+document.getElementById("hero-text").innerHTML =
+"श्रेया एग्रो एजेंसिज आधुनिक खेती के लिए उच्च गुणवत्ता वाली कृषि मशीनरी और उपकरण प्रदान करती है।";
+
+document.getElementById("p1-title").innerHTML =
+"बुल बैकहो लोडर";
+
+document.getElementById("p1-text").innerHTML =
+"खुदाई, लोडिंग और निर्माण कार्य के लिए शक्तिशाली मशीन।";
+
+document.getElementById("p2-title").innerHTML =
+"मालवा मल्टीक्रॉप थ्रेसर";
+
+document.getElementById("p2-text").innerHTML =
+"एक से अधिक फसलों की मड़ाई के लिए उच्च क्षमता वाली मशीन।";
+
+document.getElementById("p3-title").innerHTML =
+"सीड ड्रिल";
+
+document.getElementById("p3-text").innerHTML =
+"सटीक और तेज बीज बोने की आधुनिक मशीन।";
+
+document.getElementById("p4-title").innerHTML =
+"रोटावेटर";
+
+document.getElementById("p4-text").innerHTML =
+"मिट्टी तैयार करने के लिए उच्च गुणवत्ता वाली मशीन।";
+
+document.getElementById("p5-title").innerHTML =
+"मालवा स्ट्रॉ रीपर";
+
+document.getElementById("p5-text").innerHTML =
+"फसल अवशेष प्रबंधन और कटाई सहायता मशीन।";
+
+document.getElementById("p6-title").innerHTML =
+"फिनोलेक्स पाइप";
+
+document.getElementById("p6-text").innerHTML =
+"सिंचाई और पानी की व्यवस्था के लिए प्रीमियम पाइप समाधान।";
+
+document.getElementById("footer-text").innerHTML =
+"© 2026 श्रेया एग्रो एजेंसिज • पन्ना • सर्वाधिकार सुरक्षित";
+
+}else{
+
+location.reload();
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
